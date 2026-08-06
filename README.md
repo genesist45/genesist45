@@ -15,31 +15,31 @@ I'm an <b>Aspiring Web Developer</b> passionate about building full-stack websit
 ## 📚 Tech Stack:
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=css" height="48" alt="css3 logo" />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=html" height="48" alt="html5 logo" />
-  <img width="10" />
   <img src="https://skillicons.dev/icons?i=javascript" height="48" alt="javascript logo" />
   <img width="10" />
+
   <img src="https://skillicons.dev/icons?i=typescript" height="48" alt="typescript logo" />
   <img width="10" />
+
   <img src="https://skillicons.dev/icons?i=php" height="48" alt="php logo" />
   <img width="10" />
+
   <img src="https://skillicons.dev/icons?i=react" height="48" alt="react logo" />
   <img width="10" />
+
   <img src="https://skillicons.dev/icons?i=tailwind" height="48" alt="tailwindcss logo" />
   <img width="10" />
+
   <img src="https://skillicons.dev/icons?i=laravel" height="48" alt="laravel logo" />
   <img width="10" />
+
+  <img src="https://skillicons.dev/icons?i=nextjs" height="48" alt="nextjs logo" />
+  <img width="10" />
+
   <img src="https://skillicons.dev/icons?i=python" height="48" alt="python logo" />
   <img width="10" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="48" alt="cplusplus logo" />
-  <img width="10" />
+
   <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="mysql logo" />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=sqlite" height="48" alt="sqlite logo" />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=arduino" height="48" alt="arduino logo" />
 </div>
 
 ## 🌐 Socials :
