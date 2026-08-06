@@ -32,8 +32,6 @@ applications and APIs.
   <img width="10" />
   <img src="https://skillicons.dev/icons?i=laravel" height="48" alt="laravel logo" />
   <img width="10" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="48" alt="nextjs logo" />
-  <img width="10" />
   <img src="https://skillicons.dev/icons?i=python" height="48" alt="python logo" />
   <img width="10" />
   <img src="https://skillicons.dev/icons?i=cpp" height="48" alt="cplusplus logo" />
