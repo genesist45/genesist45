@@ -16,13 +16,13 @@ applications and APIs.
 ## 📚 Tech Stack:
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=javascript" height="48" alt="javascript logo" />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=typescript" height="48" alt="typescript logo" />
+  <img src="https://skillicons.dev/icons?i=css" height="48" alt="css3 logo" />
   <img width="10" />
   <img src="https://skillicons.dev/icons?i=html" height="48" alt="html5 logo" />
   <img width="10" />
-  <img src="https://skillicons.dev/icons?i=css" height="48" alt="css3 logo" />
+  <img src="https://skillicons.dev/icons?i=javascript" height="48" alt="javascript logo" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=typescript" height="48" alt="typescript logo" />
   <img width="10" />
   <img src="https://skillicons.dev/icons?i=php" height="48" alt="php logo" />
   <img width="10" />
