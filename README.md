@@ -9,7 +9,7 @@ I'm an <b>Aspiring Web Developer</b> passionate about building full-stack websit
 
 
 ## 💫 About Me :
-- I'm a 3rd-year student pursuing a <b>Bachelor of Science in Information Technology</b>.
+- I'm a 4th-year student pursuing a <b>Bachelor of Science in Information Technology</b>.
 - I'm looking forward to collaborating on future projects.
   
 ## 📚 Tech Stack:
