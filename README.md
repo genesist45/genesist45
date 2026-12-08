@@ -16,7 +16,7 @@ I'm an <b>Aspiring Web Developer</b> passionate about building full-stack websit
 <div align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,cpp,react,tailwind,nextjs&theme=dark&perline=10" />
   <br><br>
-  <img src="https://skillicons.dev/icons?i=laravel,flutter,dart,mysql,sqlite,postgres,arduino,git,bash&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=laravel,flutter,dart,mysql,sqlite,arduino,,bash&theme=dark&perline=10" />
 </div>
 
 ## 🌐 Socials :
