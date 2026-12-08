@@ -12,34 +12,10 @@ I'm an <b>Aspiring Web Developer</b> passionate about building full-stack websit
 - I'm a 4th-year student pursuing a <b>Bachelor of Science in Information Technology</b>.
 - I'm looking forward to collaborating on future projects.
   
-## 📚 Tech Stack:
-
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=javascript" height="48" alt="javascript logo" />
-  <img width="10" />
-
-  <img src="https://skillicons.dev/icons?i=typescript" height="48" alt="typescript logo" />
-  <img width="10" />
-
-  <img src="https://skillicons.dev/icons?i=php" height="48" alt="php logo" />
-  <img width="10" />
-
-  <img src="https://skillicons.dev/icons?i=react" height="48" alt="react logo" />
-  <img width="10" />
-
-  <img src="https://skillicons.dev/icons?i=tailwind" height="48" alt="tailwindcss logo" />
-  <img width="10" />
-
-  <img src="https://skillicons.dev/icons?i=laravel" height="48" alt="laravel logo" />
-  <img width="10" />
-
-  <img src="https://skillicons.dev/icons?i=nextjs" height="48" alt="nextjs logo" />
-  <img width="10" />
-
-  <img src="https://skillicons.dev/icons?i=python" height="48" alt="python logo" />
-  <img width="10" />
-
-  <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="mysql logo" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,cpp,react,tailwind,nextjs&theme=dark&perline=10" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=laravel,flutter,dart,mysql,sqlite,postgres,arduino,git,bash&theme=dark&perline=10" />
 </div>
 
 ## 🌐 Socials :
