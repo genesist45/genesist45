@@ -5,7 +5,7 @@
 
 ## **Hi there!** Wassup 👋
 
-I'm an <b>Aspiring Web Developer</b> passionate about building full-stack websites, interactive applications, and IoT-based systems that combine clean design with efficient functionality and production-ready applications and APIs.
+I'm an <b>Aspiring Full-Stack Web Developer</b> passionate about building full-stack websites, interactive applications, and IoT-based systems that combine clean design with efficient functionality and production-ready applications and APIs.
 
 
 ## 💫 About Me :
